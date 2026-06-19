@@ -16,4 +16,4 @@ set expandtab
 " colorscheme aqua
 
 " Looks pretty different but also kind of cool
-# colorscheme molokai
+" colorscheme molokai
